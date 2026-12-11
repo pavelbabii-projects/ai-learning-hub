@@ -1,0 +1,13 @@
+﻿namespace AILearningHub.Api.Models
+{
+    public class Lesson
+    {
+        public int Id { get; set; }
+
+        public string Title { get; set; } = string.Empty;
+
+        public string Description { get; set; } = string.Empty;
+
+        public string TaskDescription { get; set; } = string.Empty;
+    }
+}
