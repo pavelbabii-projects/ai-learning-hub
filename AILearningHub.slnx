@@ -3,7 +3,9 @@
     <Project Path="backend/AILearningHub.Api/AILearningHub.Api.csproj" />
   </Folder>
   <Folder Name="/Элементы решения/">
+    <File Path=".dockerignore" />
     <File Path=".gitignore" />
+    <File Path="dockerfile" />
     <File Path="README.md" />
   </Folder>
   <Project Path="frontend/frontend.esproj">
